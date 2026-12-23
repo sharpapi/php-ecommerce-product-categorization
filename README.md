@@ -144,6 +144,20 @@ try {
 ```
 ---
 
+## Links
+
+Learn more about the [Product Categorization API](https://sharpapi.com/en/catalog/ai/e-commerce/product-categorization) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Product Description Generator API](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator)
+- [Product Review Sentiment Checker API](https://sharpapi.com/en/catalog/ai/e-commerce/product-review-sentiment-checker)
+- [SEO & Social Media Tags Generator API](https://sharpapi.com/en/catalog/ai/seo/seo-social-media-tags-generator)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
